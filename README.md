@@ -6,7 +6,9 @@ A gesture-controlled digital whiteboard built with Python, OpenCV and MediaPipe.
 
 ## Demo
 
-[▶ Watch the 47-second video demonstration](demo/Digital-Whiteboard-Demo.mp4) (MP4, 2.8 MB). The demo shows drawing and erasing with hand gestures.
+![Animated preview of drawing and erasing with hand gestures](demo/Digital-Whiteboard-Preview.gif)
+
+[Download the full 47-second demonstration (MP4, 2.8 MB)](https://raw.githubusercontent.com/AntonioBarragan10/Digital-Whiteboard/main/demo/Digital-Whiteboard-Demo.mp4).
 
 ## Features
 
@@ -31,7 +33,8 @@ Digital-Whiteboard/
 │   ├── camara.py          # Hand landmark and finger detection
 │   └── main.py            # Separate camera and whiteboard windows
 ├── demo/
-│   └── Digital-Whiteboard-Demo.mp4
+│   ├── Digital-Whiteboard-Demo.mp4
+│   └── Digital-Whiteboard-Preview.gif
 ├── requirements.txt
 ├── .gitignore
 └── README.md
